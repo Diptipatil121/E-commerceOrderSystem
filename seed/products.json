@@ -1,0 +1,9 @@
+{
+  "slug": "products",
+  "documents": [
+    { "data": { "name": "Ridgeline 28L Pack", "slug": "ridgeline-28l-pack", "description": "A streamlined daypack with a ventilated back panel, a hydration sleeve, and a weather-resistant ripstop shell. Built for long days and light loads.", "category": "Packs", "price": 8900, "stock": 24, "badge": "Bestseller", "active": true } },
+    { "data": { "name": "Ember Camp Mug", "slug": "ember-camp-mug", "description": "A double-wall stainless steel mug that keeps your first coffee warm through a slow morning at camp. The wide handle is easy to grip with gloves.", "category": "Camp Kitchen", "price": 2400, "stock": 38, "active": true } },
+    { "data": { "name": "Timberline 2P Tent", "slug": "timberline-2p-tent", "description": "A freestanding two-person shelter with a full rainfly, two doors, and color-coded poles for an easy pitch at dusk.", "category": "Shelter", "price": 17900, "stock": 12, "badge": "New arrival", "active": true } },
+    { "data": { "name": "Drift Roll Sleeping Pad", "slug": "drift-roll-sleeping-pad", "description": "A closed-cell foam sleeping pad that rolls small, dries quickly, and doubles as a sit pad at the end of the trail.", "category": "Accessories", "price": 4900, "stock": 19, "active": true } }
+  ]
+}

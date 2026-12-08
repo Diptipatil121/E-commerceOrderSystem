@@ -1,0 +1,9 @@
+{
+  "slug": "media",
+  "documents": [
+    { "data": { "alt": "Olive expedition backpack" }, "file": "seed/media/trailkit-pack.jpg" },
+    { "data": { "alt": "Charcoal insulated camp mug" }, "file": "seed/media/trailkit-mug.jpg" },
+    { "data": { "alt": "Pitched forest green tent" }, "file": "seed/media/trailkit-tent.jpg" },
+    { "data": { "alt": "Rolled olive sleeping pad" }, "file": "seed/media/trailkit-pad.jpg" }
+  ]
+}

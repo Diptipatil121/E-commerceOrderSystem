@@ -1,0 +1,10 @@
+{
+  "description": "Shop products, manage a cart, and complete purchases with order tracking, payment confirmation, and inventory updates for a seamless customer experience.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
